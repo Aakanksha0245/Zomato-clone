@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zomato Clone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+  <div class="left">
+    <h1 class="logo">zomato</h1>
+  </div>
+
+  <div class="center">
+    <input type="text" placeholder="Search for restaurant, cuisine or a dish">
+  </div>
+
+  <div class="right auth">
+    <span>Log in</span>
+    <span>Sign up</span>
+  </div>
+</header>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  Home / India / Bhopal Restaurants
+</div>
+
+<!-- CATEGORY TABS -->
+<div class="categories">
+  <div class="category active">🍽️ Dining Out</div>
+  <div class="category">🛵 Delivery</div>
+  <div class="category">🍺 Nightlife</div>
+</div>
+
+<!-- COLLECTIONS SECTION -->
+<section class="collections-section">
+  <div class="collections-header">
+    <h2>Collections</h2>
+    <span class="all">All collections in Bhopal →</span>
+  </div>
+
+  <p class="collection-sub">
+    Explore curated lists of top restaurants, cafes, pubs, and bars in Bhopal, based on trends
+  </p>
+
+  <div class="collections">
+    <div class="collection-card">
+      <img src="./rooftop.avif" alt="Great Cafes">
+      <div class="overlay">
+        <strong>Great Cafes</strong><br>
+        <small>17 Places</small>
+      </div>
+    </div>
+
+    <div class="collection-card">
+      <img src="./infinity.avif" alt="Best Luxury Dining">
+      <div class="overlay">
+        <strong>Best Luxury Dining</strong><br>
+        <small>29 Places</small>
+      </div>
+    </div>
+
+    <div class="collection-card">
+      <img src="./bar.avif" alt="Best Bars & Pubs">
+      <div class="overlay">
+        <strong>Best Bars & Pubs</strong><br>
+        <small>19 Places</small>
+      </div>
+    </div>
+
+    <div class="collection-card">
+      <img src="./zaaiqa.avif" alt="Sky High Sips">
+      <div class="overlay">
+        <strong>Sky High Sips</strong><br>
+        <small>16 Places</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="filters-bar">
+  <button>Filters</button>
+  <button>Offers</button>
+  <button>Rating: 4.5+</button>
+  <button>Serves Alcohol</button>
+  <button>Open Now</button>
+</div>
+
+<h2 class="title">Restaurants in Bhopal</h2>
+
+<!-- RESTAURANTS -->
+<div id="root" class="container"></div>
+
+<script src="first.js"></script>
+<script src="app.js"></script>
+</body>
+</html> 
